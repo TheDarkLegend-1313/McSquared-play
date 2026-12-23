@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script src="./playgama-bridge.js"></script>
+  <link rel="icon" href="./Icons/face.png">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#168ae8">
+  <title>Cube Hop</title>
+  <style>body{margin:0;background:#54bcff}</style>
+</head>
+<body>
+<script>
+(async()=>{
+  let sdk
+  try{await bridge.initialize();sdk=bridge}catch(e){console.warn('Platform unavailable',e)}
+  const progress=n=>sdk?.setGameLoadingProgress(n)
+  progress(5)
+  document.body.innerHTML='<main id="app"><canvas></canvas><div id="ui"></div><section id="loading"><img src="Title.png" width="320" alt="Cube Hop"><progress value="0.1"></progress></section></main>'
+  const css=document.createElement('link')
+  css.rel='stylesheet';css.href='game.css'
+  document.head.append(css)
+  const module=await import('./game.js')
+  progress(48)
+  document.querySelector('progress').value=.48
+  await module.play(sdk,progress)
+  document.querySelector('#loading').remove()
+  progress(100)
+  requestAnimationFrame(()=>requestAnimationFrame(()=>sdk?.platform.sendMessage('game_ready')))
+})().catch(e=>{
+ console.error(e)
+ document.body.innerHTML='<p style="font:18px system-ui;text-align:center;color:#192753;margin:35vh auto">Unable to start Cube Hop. Enable WebGL 2 and reload.</p>'
+})
+</script>
+</body>
+</html>
