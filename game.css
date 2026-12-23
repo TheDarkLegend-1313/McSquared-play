@@ -63,7 +63,10 @@ button.chosen{background:#11c4a2;color:#fff;box-shadow:0 1.15cqw #078b79}
 #counter{top:93%;font-size:4.1cqw;padding:2cqw 4cqw}
 #lesson{top:83.4%;text-align:center;font-size:4.45cqw;max-width:96%;padding:3cqw 4cqw}
 #direction{position:absolute;translate:-50% -50%;border-radius:50%;background:#00b881;padding:1.9cqw;width:7.5cqw}
-.gold{background:#ffa511;box-shadow:0 1.4cqw #dd8004}
+.gold{background:#ffa511;box-shadow:0 1.4cqw #dd8004;font-size:6.2cqw}
+#username{overflow:hidden;text-overflow:ellipsis;max-width:51cqw}
+.sheet button{min-width:0}
+#lesson{white-space:normal;line-height:1.1;width:max-content}
 .icon-grid{grid-template-columns:repeat(4,1fr)}
 .icon-grid button{font-size:3.8cqw;gap:1.6cqw}
 .icon-grid img{height:10cqw}

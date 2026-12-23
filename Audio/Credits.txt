@@ -1,0 +1,13 @@
+Cube Hop browser soundtrack
+
+The music is Level 1 from 5 Chiptunes (Action) by Juhani Junkala (SubspaceAudio).
+https://opengameart.org/content/5-chiptunes-action
+
+The effects are from Kenney's Interface Sounds and Digital Audio packs.
+https://kenney.nl/assets/interface-sounds
+https://kenney.nl/assets/digital-audio
+
+These audio assets are released under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The selected tracks were converted to MP3 for browser playback.
